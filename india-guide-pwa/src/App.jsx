@@ -1,9 +1,18 @@
-import { useState } from "react";
-export default function App() {
-  return (
-    <div style={{fontFamily:"sans-serif",padding:20,maxWidth:480,margin:"0 auto"}}>
-      <h1>🇮🇳 India Guide</h1>
-      <p>App is loading correctly!</p>
-    </div>
-  );
+{
+  "name": "india-travel-guide",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  },
+  "scripts": {
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
 }
